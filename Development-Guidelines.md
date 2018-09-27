@@ -112,7 +112,7 @@ When creating something that could be used on multiples sites add `bc_` prefix t
 ```
 
 ```html
-<button class="bc_btn bc_btn-default"></button>
+<button class="bc_btn bc_btn-default">Click Me!</button>
 ```
 
 #### Site / App Specific Components
@@ -128,7 +128,7 @@ When creating something that could be used on single site or app add a namespace
 ```
 
 ```html
-<button class="bc_btn bc_btn-default dg_btn-default"></button>
+<button class="bc_btn bc_btn-default dg_btn-default">Click Me!</button>
 ```
 
 ### Colors
