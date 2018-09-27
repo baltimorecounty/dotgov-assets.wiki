@@ -43,7 +43,7 @@ When building your project the files should be combined and minified into a sing
 
 A **template** specific JavaScript file is something that will be used on a template. This is the least preferred type of script, as we hope to limit the number of templates for ease of maintenance. In the case that you need this, be sure to verify the web team that this script is need at the template level. These scripts must live in the main assets project associated with the website you are working on.
 
-Your Project Structure for **Template **Specific will be:
+Your Project Structure for **Template** Specific will be:
 
 - js
   - template-specific
