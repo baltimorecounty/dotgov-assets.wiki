@@ -53,7 +53,7 @@ Your Project Structure for **Template** Specific will be:
 
 When building your project the files should be combined and minified into a single file and follow the following name format:
 
-`{siteNamespace}-site-master.min.js`
+`{siteNamespace}-template-master.min.js`
 
 #### Page Specific
 
