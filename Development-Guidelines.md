@@ -164,7 +164,8 @@ We use a combination of the basic file structured described in the sass [docs](h
 
 ```
 - stylesheets
-  - modules                  # our variables and mixins
+  - variables                # 
+  - mixins                   # 
   - partials
     - base                   # contains basic sheets, see sass guide above
     - components             # custom components, example large button
