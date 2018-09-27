@@ -28,11 +28,13 @@ A **site **specific JavaScript file is something that will be used on every page
 
 Your Project Structure for **Site **Specific will be:
 
+```
 - js
   - site-specific
     - script-1.js
     - script-2.js
     - script-3.js
+```
 
 When building your project the files should be combined and minified into a single file and follow the following name format:
 
@@ -44,11 +46,13 @@ A **template** specific JavaScript file is something that will be used on a temp
 
 Your Project Structure for **Template** Specific will be:
 
+```
 - js
   - template-specific
     - script-1.js
     - script-2.js
     - script-3.js
+```
 
 When building your project the files should be combined and minified into a single file and follow the following name format:
 
@@ -60,11 +64,13 @@ A **page** specific JavaScript file is something that will on a single page of t
 
 Your Project Structure for **Page** Specific will be:
 
+```
 - js
   - page-specific
     - script-1.js
     - script-2.js
     - script-3.js
+```
 
 When building your project the files should be combined and minified into a single file and follow the following name format:
 
@@ -98,3 +104,19 @@ Design team should specify a set number of base colors. Developers will then gen
 - $primary-color-darkest
 
 Note: TODO: add something about grayscale and setting a base gray color. White will always be "white"
+
+### Organization
+
+We use a combination of the basic file structured described in the sass [docs](http://thesassway.com/beginner/how-to-structure-a-sass-project) and our own custom structure.
+
+```
+- stylesheets
+  - modules       # our variables and mixins
+  - partials
+    - base        # contains basic sheets, see sass guide above
+    - components  # custom components, example large button
+    - template    # specific to a website template or app
+    - site        # specific to entire website or app, example navigation
+    - overrides   # used to override things we don't have control over
+  - vendor        # anything that comes from a vendor that we need in a project
+```
