@@ -146,6 +146,14 @@ Design team should specify a set number of base colors. Developers will then gen
 
 Note: TODO: add something about grayscale and setting a base gray color. White will always be "white"
 
+### Margins and Padding
+
+TODO: 
+
+### Typography
+
+TODO: 
+
 ### Organization
 
 We use a combination of the basic file structured described in the sass [docs](http://thesassway.com/beginner/how-to-structure-a-sass-project) and our own custom structure.
