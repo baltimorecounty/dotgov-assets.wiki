@@ -96,3 +96,5 @@ Design team should specify a set number of base colors. Developers will then gen
 - $primary-color
 - $primary-color-dark
 - $primary-color-darkest
+
+Note: TODO: add something about grayscale and setting a base gray color. White will always be "white"
