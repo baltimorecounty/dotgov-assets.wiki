@@ -151,13 +151,14 @@ We use a combination of the basic file structured described in the sass [docs](h
 
 ```
 - stylesheets
-  - modules       # our variables and mixins
+  - modules                  # our variables and mixins
   - partials
-    - base        # contains basic sheets, see sass guide above
-    - components  # custom components, example large button
-    - template    # specific to a website template or app
-    - site        # specific to entire website or app, example navigation
-    - overrides   # used to override things we don't have control over
-  - vendor        # anything that comes from a vendor that we need in a project
-- {siteNamespace}-main.scss
+    - base                   # contains basic sheets, see sass guide above
+    - components             # custom components, example large button
+    - template               # specific to a website template or app
+    - site                   # specific to entire website or app, example navigation
+    - overrides              # used to override things we don't have control over
+  - vendor                   # anything that comes from a vendor that we need in a project
+- bc-main.css                # generic baltimore county styles
+- {siteNamespace}-main.scss  # site / app specific styles
 ```
