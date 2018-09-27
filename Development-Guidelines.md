@@ -134,7 +134,7 @@ When creating something that could be used on single site or app add a namespace
 <button class="bc_btn bc_btn-default dg_btn-default">Click Me!</button>
 ```
 
-### Colors
+### Branding and Colors
 
 Design team should specify a set number of base colors. Developers will then generate the following variables based on the colors, for example:
 
