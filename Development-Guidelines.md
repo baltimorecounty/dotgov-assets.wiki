@@ -146,6 +146,10 @@ Design team should specify a set number of base colors. Developers will then gen
 
 Note: TODO: add something about grayscale and setting a base gray color. White will always be "white"
 
+### Icons
+
+TODO: 
+
 ### Margins and Padding
 
 TODO: 
