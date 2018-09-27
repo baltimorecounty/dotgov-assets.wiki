@@ -75,6 +75,10 @@ When building your project the files should be combined and minified into a sing
 
 There isn't much explanation required here. Apps and Widgets should be included in their own git repository and must be able to be released independent of the main assets project. In order to develop Applications and Widgets follow our guidelines found [here](Application-and-Widget-Design-Guidelines)
 
+#### Shared Javascript
+
+Sometimes there is some code that isn't specific to a site or app. We have a utitlies (TODO: create this) project for that. Using es6 you can import whatever you need into your application from there. If it doesn't exist. Please contribute to the project.
+
 ## Sass / CSS
 
 TODO:
