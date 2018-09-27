@@ -74,7 +74,7 @@ When building your project the files should be combined and minified into a sing
 
 #### App / Widget
 
-There isn't much explanation required here. Apps and Widgets should be included in their own git repository and must be able to be released independent of the main assets project.
+There isn't much explanation required here. Apps and Widgets should be included in their own git repository and must be able to be released independent of the main assets project. In order to develop Applications and Widgets follow our guidelines found [here](Application-and-Widget-Design-Guidelines)
 
 ## Sass / CSS
 
