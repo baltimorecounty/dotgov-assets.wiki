@@ -93,6 +93,44 @@ Sometimes there is some code that isn't specific to a site or app. We have a uti
 - Margins, Padding and Typography should follow a consistent pattern
 - Use normalized styles for base (tOdo: better describe this)
 
+### Namespacing
+
+#### General Components
+
+When creating something that could be used on multiples sites add `bc_` prefix to your css class name.
+
+**Example**: 
+
+```scss
+.bc_btn {
+  padding: 5px;
+}
+
+.bc_btn-default {
+  background: $gray;
+}
+```
+
+```html
+<button class="bc_btn bc_btn-default"></button>
+```
+
+#### Site / App Specific Components
+
+When creating something that could be used on single site or app add a namespace that makes sense and corresponds to the name of your app. In the example below we are using `dg_` for dotgov.
+
+**Example**: 
+
+```scss
+.dg_btn-default {
+  background: $gold;
+}
+```
+
+```html
+<button class="bc_btn bc_btn-default dg_btn-default"></button>
+```
+
 ### Colors
 
 Design team should specify a set number of base colors. Developers will then generate the following variables based on the colors, for example:
