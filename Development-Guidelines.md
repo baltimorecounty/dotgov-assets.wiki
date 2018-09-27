@@ -17,6 +17,7 @@ This guide provides the Dos and Dont's for development at Baltimore County.
 - Follow [airbnb style guide](https://github.com/airbnb/javascript)
 - Use es6, then transpile
 - Prefer React for Widgets / Applications
+- TODO: Do we want to include type checking?
 
 ### Organization
 
