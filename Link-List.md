@@ -17,7 +17,7 @@ The link list provides a list of easily selectable links to the user
 
 ### Default
 
-TODO: Image Goes Here
+TODO: Render the component here
 
 **Markup**
 ```html
