@@ -1,0 +1,81 @@
+## Overview
+
+This guide provides the Dos and Dont's for development at Baltimore County.
+
+## Ideals
+
+- Document First, Build Second
+- Start small (see [atomic design](http://bradfrost.com/blog/post/atomic-web-design/))
+- Code should always be readable
+
+## JavaScript
+
+### Ideals
+
+- Start with Vanilla JS
+- Always minify production code
+- Follow [airbnb style guide](https://github.com/airbnb/javascript)
+- Keep scripts small
+- Use es6, then transpile
+- Prefer React for Widgets / Applications
+
+### Organization
+
+There are four distinct types of JavaScript files we will have on our sites. This section describes how to organize those files.
+
+#### Site Specific
+
+A **site **specific JavaScript file is something that will be used on every page of the site. An example of this, would be the logic for a Navigation Driven by a Hamburger Menu. These scripts must live in the main assets project associated with the website you are working on.
+
+Your Project Structure for **Site **Specific will be:
+
+- js
+  - site-specific
+    - script-1.js
+    - script-2.js
+    - script-3.js
+
+When building your project the files should be combined and minified into a single file and follow the following name format:
+
+`{siteNamespace}-site-master.min.js`
+
+#### Template Specific
+
+A **template** specific JavaScript file is something that will be used on a template. This is the least preferred type of script, as we hope to limit the number of templates for ease of maintenance. In the case that you need this, be sure to verify the web team that this script is need at the template level. These scripts must live in the main assets project associated with the website you are working on.
+
+Your Project Structure for **Template **Specific will be:
+
+- js
+  - template-specific
+    - script-1.js
+    - script-2.js
+    - script-3.js
+
+When building your project the files should be combined and minified into a single file and follow the following name format:
+
+`{siteNamespace}-site-master.min.js`
+
+#### Page Specific
+
+A **page** specific JavaScript file is something that will on a single page of the site. **Page** specific scripts are similar to app / widget scripts, but are usually small and interact with elements of the page, that we would not have control over in our scripts. **TODO: I think we want to store these in their own repo.** They should be able to be released independent of the main assets project.
+
+Your Project Structure for **Page** Specific will be:
+
+- js
+  - page-specific
+    - script-1.js
+    - script-2.js
+    - script-3.js
+
+When building your project the files should be combined and minified into a single file and follow the following name format:
+
+`{siteNamespace}-{page-description}.min.js`
+
+
+#### App / Widget
+
+There isn't much explanation required here. Apps and Widgets should be included in their own git repository and must be able to be released independent of the main assets project.
+
+## Sass / CSS
+
+TODO:
