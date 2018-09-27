@@ -2,6 +2,14 @@
 
 The link list provides a list of easily selectable links to the user
 
+## Usage Guidelines
+
+TODO: dan will put something really smart here
+
+## Usability Guidelines
+
+TODO: dan will put something really smart here
+
 ## Child Components
 - Icon (link would go here)
 - Link (link would go here)
