@@ -81,4 +81,18 @@ Sometimes there is some code that isn't specific to a site or app. We have a uti
 
 ## Sass / CSS
 
-TODO:
+### Ideals
+
+- Prefer variables
+- Margins, Padding and Typography should follow a consistent pattern
+- Use normalized styles for base (tOdo: better describe this)
+
+### Colors
+
+Design team should specify a set number of base colors. Developers will then generate the following variables based on the colors, for example:
+
+- $primary-color-lightest
+- $primary-color-light
+- $primary-color
+- $primary-color-dark
+- $primary-color-darkest
