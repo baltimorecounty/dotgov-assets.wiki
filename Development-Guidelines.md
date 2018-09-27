@@ -95,6 +95,8 @@ Sometimes there is some code that isn't specific to a site or app. We have a uti
 
 ### Namespacing
 
+TODO: add something here about being consistent and overriding general components.
+
 #### General Components
 
 When creating something that could be used on multiples sites add `bc_` prefix to your css class name.
