@@ -15,7 +15,6 @@ This guide provides the Dos and Dont's for development at Baltimore County.
 - Start with Vanilla JS
 - Always minify production code
 - Follow [airbnb style guide](https://github.com/airbnb/javascript)
-- Keep scripts small
 - Use es6, then transpile
 - Prefer React for Widgets / Applications
 
