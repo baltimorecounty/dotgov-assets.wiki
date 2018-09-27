@@ -119,4 +119,5 @@ We use a combination of the basic file structured described in the sass [docs](h
     - site        # specific to entire website or app, example navigation
     - overrides   # used to override things we don't have control over
   - vendor        # anything that comes from a vendor that we need in a project
+- {siteNamespace}-main.scss
 ```
