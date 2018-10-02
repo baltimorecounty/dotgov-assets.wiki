@@ -1,0 +1,8 @@
+- **Data Driven** - each aspect of the website/application has at the minimum a json file that describes the content or data
+- No bootstrap *
+- No jQuery*
+- Lightweight
+- **Accessible** - can we associate a percentage or something with WAVE
+-- Must be WCAG 2.0 AA compliant; AAA is ideal
+- Page Speed Score over 75?
+- Style guide should be developed in parallel with design and be resuable. Components should be able to easily integrate into guide for examples/code snippets etc.
