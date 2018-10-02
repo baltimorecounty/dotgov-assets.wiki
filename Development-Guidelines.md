@@ -8,6 +8,10 @@ This guide provides the Dos and Dont's for development at Baltimore County.
 - Start small (see [atomic design](http://bradfrost.com/blog/post/atomic-web-design/))
 - Code should always be readable
 
+## Bundling
+
+We will be using [webpack](https://webpack.js.org/) for bundling
+
 ## JavaScript
 
 ### Ideals
