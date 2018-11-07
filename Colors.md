@@ -2,8 +2,8 @@
 
 This document describes how we use colors on our sites.
 
-## Accessability
-Dan add something good here
+## Accessibility
+Colors used for text provide sufficient contrast according WCAG 2.1 Level AA.
 
 ## Variable First Approach
 
