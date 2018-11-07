@@ -3,7 +3,7 @@
 This document describes how we use colors on our sites.
 
 ## Accessibility
-Colors used for text must provide sufficient contrast according WCAG 2.1 Level AA. Iconography does not need to meet this minimums as long as it accompanied by a text label that does.
+Colors used for text must provide sufficient contrast according WCAG 2.1 Level AA. Iconography is not required to meet this minimum as long as it's accompanied by a text label that meeting WCAG 2.1 AA.
 
 ## Variable First Approach
 
