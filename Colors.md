@@ -7,7 +7,9 @@ Colors used for text must provide sufficient contrast according WCAG 2.1 Level A
 
 ## Variable First Approach
 
-You will use Sass to manage your project. Colors will be provided by the designer. You should add a meaningful color name for each variable. The variable name will be specific to the color, but should be a name that makes sense to others. For example, you may be using a shade of blue that is lighter than the color `blue` but you can still name that variable `$blue`. We chose to name the variables after their color names to make it easier to use for designers and developers. In the case that a color completely changes, the variable name will need to be changed too. You will need to perform a find and replace to change the existing color to the new color.
+You will use Sass to manage your project. Color values will be provided by the designer and you should add a meaningful color name for each variable. The variable name will be specific to the color and should be a name that makes sense to others. For example, you may be using a shade of blue that is lighter than the color `blue` but you can still name that variable `$blue`.
+
+We chose to name the variables after their color names to make it easier to use for designers and developers. In the case that a color completely changes, the variable name will need to be changed too. You will need to perform a find and replace to change the existing color to the new color.
 
 **Example**
 ```sass
