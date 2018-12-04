@@ -9,3 +9,4 @@ The following set of guideslines are based on the recommendations in [Form Desig
 * Should limit form fields to ones you only really need, this can include optional fields
 * Optional fields should be spelled out, required fields do not need asterick. [Example](https://codepen.io/martypowell/full/RqqLZP/)
 * If you know the length of a field, the input's width should reflect the size, a good example of this would be a zipcode
+* Links should be used when you need to utlize their default functionality aka a window.location change, otherwise you should use a button. There should be a clear distinction between a button and a link.
