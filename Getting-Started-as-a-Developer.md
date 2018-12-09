@@ -1,0 +1,26 @@
+## Mission
+
+Provide fast, user friendly, consistent experiences to all consumers of our websites and applications.
+
+## Code of Conduct
+
+In order to our achieve our mission, we will:
+
+- Each member of the group is equal and should feel comfortable expressing themselves, you will be heard
+- Work together as a group
+- Treat each other with respect
+- Hold each other accountable
+- Continuously provide feedback, so that we can improve
+
+## Goals
+
+- Simplicity
+- Build small reusable components to build websites and apps
+- Components will be accessible to all users
+- Provide appropriate testing for our code
+- Provide quick turnaround time for bug fixes and new features
+- Get better everyday
+
+## Communication
+
+Group members are responsible for communicating in a timely matter to each other and other groups. It is acceptable to have bad news, just make sure it is clearly communicated.
