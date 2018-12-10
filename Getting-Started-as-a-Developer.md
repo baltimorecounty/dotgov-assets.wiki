@@ -24,3 +24,12 @@ In order to our achieve our mission, we will:
 ## Communication
 
 Group members are responsible for communicating in a timely matter to each other and other groups. It is acceptable to have bad news, just make sure it is clearly communicated.
+
+## Responsibilities
+
+- Support Web Services service tickets
+- Develop and maintain Design Systems
+- Javascript, CSS, HTML and .net development
+- Unit and Integration Testing
+- Develop API's to expose internal data to the public
+- Provide accessible web sites, pages and applications
