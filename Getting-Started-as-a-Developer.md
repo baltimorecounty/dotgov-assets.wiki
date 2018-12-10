@@ -4,7 +4,7 @@ Provide fast, user friendly, consistent experiences to all consumers of our webs
 
 In order to our achieve our mission, we will:
 
-- Each member of the group is equal and should feel comfortable expressing themselves, you will be heard
+- Treat each other as equals and should feel comfortable expressing oneself, you will be heard
 - Work together as a group
 - Treat each other with respect
 - Hold each other accountable
