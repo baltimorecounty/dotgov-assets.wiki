@@ -2,8 +2,6 @@
 
 Provide fast, user friendly, consistent experiences to all consumers of our websites and applications.
 
-## Code of Conduct
-
 In order to our achieve our mission, we will:
 
 - Each member of the group is equal and should feel comfortable expressing themselves, you will be heard
