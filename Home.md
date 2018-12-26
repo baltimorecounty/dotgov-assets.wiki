@@ -26,7 +26,7 @@ We wanted users to get a branded feel of using a Baltimore County website or app
 
 ## Want to contribute?
 
-You don't have to work at Baltimore County to contribute. Follow this guide (TODO) add guide to get started
+You don't have to work at Baltimore County to contribute. Follow this [guide](https://github.com/baltimorecounty/dotgov-assets/wiki/Getting-Started-as-a-Developer) to get started.
 
 
 Shoutout to [USPTO](http://uspto.github.io/designpatterns/index.html) for the inspiration (and some wording) in this guide.
