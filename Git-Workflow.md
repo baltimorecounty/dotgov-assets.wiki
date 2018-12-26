@@ -13,7 +13,7 @@ This is the nonstandard process for the release of web features, once the [[defi
 
 _**All releases must be authorized by a Web Services manager (Heather List or Dan Fox).**_
 
-1. Make sure your issue(s) is/are added to the issue list. Make sure you're documenting as if someone else will be following the directions. This should have already been done by now. Right?
+1. Make sure your issue(s) is/are added to the issue list. Make sure you're documenting as if someone else will be following the directions.
 1. Confirm the release timing with the team. 
 1. Bring your development branch up to date with master.
     1. UPDATE YOUR LOCAL MASTER AND INTEGRATION!!!
