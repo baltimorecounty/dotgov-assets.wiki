@@ -4,8 +4,8 @@ Follow the standard [Github flow](https://guides.github.com/introduction/flow/) 
 
 ## Protected Branches
 
-- **integration **- the latest, greatest development code. Feature branches are merged into this branch.
-- **master **- the latest, greatest production code. Hot-fixes are merged into this branch.
+- **integration** - the latest, greatest development code. Feature branches are merged into this branch.
+- **master** - the latest, greatest production code. Hot-fixes are merged into this branch.
 
 ## Hot-fixes
 
