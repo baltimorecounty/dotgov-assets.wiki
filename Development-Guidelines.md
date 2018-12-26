@@ -4,23 +4,23 @@ This guide provides the Dos and Dont's for development at Baltimore County.
 
 ## Ideals
 
-- Document First, Build Second
-- Start small (see [atomic design](http://bradfrost.com/blog/post/atomic-web-design/))
-- Code should always be readable
+- Document first, build second.
+- Start small. (See [atomic design](http://bradfrost.com/blog/post/atomic-web-design/).)
+- Code should always be readable.
 
 ## Bundling
 
-We will be using [webpack](https://webpack.js.org/) for bundling
+We will be using [webpack](https://webpack.js.org/) for bundling.
 
 ## JavaScript
 
 ### Ideals
 
-- Start with Vanilla JS
-- Always minify production code
-- Follow [airbnb style guide](https://github.com/airbnb/javascript)
-- Use es6, then transpile
-- Prefer React for Widgets / Applications
+- Start with Vanilla JS.
+- Always minify production code.
+- Follow [airbnb style guide](https://github.com/airbnb/javascript).
+- Use es6, then transpile.
+- Prefer React for widgets/applications.
 - TODO: Do we want to include type checking?
 
 ### Organization
@@ -94,9 +94,9 @@ Sometimes there is some code that isn't specific to a site or app. We have a uti
 
 ### Ideals
 
-- Prefer variables
-- Margins, Padding and Typography should follow a consistent pattern
-- Use normalized styles for base (tOdo: better describe this)
+- Prefer variables.
+- Margins, padding and typography should follow a consistent pattern.
+- Use normalized styles for base (TODO: better describe this).
 
 ### Namespacing
 
