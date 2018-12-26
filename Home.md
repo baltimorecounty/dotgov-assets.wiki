@@ -16,7 +16,7 @@ A lot of our projects use Bootstrap, but not all of them. We are choosing to exc
 
 ## How can I use it?
 
-Our documentation provides everything you need to get started. Start with the Getting Started section. (TODO: added documentation)
+Our [documentation](https://github.com/baltimorecounty/dotgov-assets/wiki/Getting-Started-as-a-Developer) to get started provides everything you need to get started.
 
 ## Why did we make it?
 
