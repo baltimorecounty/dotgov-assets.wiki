@@ -3,6 +3,7 @@ As to not reivent the wheel, we use the [Airbnb Style Guide](https://github.com/
 
 ### Patterns
 
+TODO
 
 ## Styles
 Some of our styles differ from Airbnb, follow this section below
