@@ -33,4 +33,4 @@ Group members are responsible for communicating in a timely matter to each other
 - Provide accessible web sites, pages and applications
 
 
-Ready to contribute? follow our [Getting Started](https://github.com/baltimorecounty/dotgov-assets/wiki/Getting-Started-as-a-Developer)
+Ready to contribute? follow our [Getting Started Guide](https://github.com/baltimorecounty/dotgov-assets/wiki/Getting-Started-as-a-Developer)
