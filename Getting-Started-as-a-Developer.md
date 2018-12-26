@@ -4,6 +4,7 @@ The following guide, should get you up and running with front end development fo
 
 Review the following guides:
 
+- [Front End Develop Overview](https://github.com/baltimorecounty/dotgov-assets/wiki/Front-End-Developer-Overview)
 - [Development Guidelines](https://github.com/baltimorecounty/dotgov-assets/wiki/Development-Guidelines)
 - [Git Workflow](https://github.com/baltimorecounty/dotgov-assets/wiki/Git-Workflow)
 - [Tooling](https://github.com/baltimorecounty/dotgov-assets/wiki/Tooling)
