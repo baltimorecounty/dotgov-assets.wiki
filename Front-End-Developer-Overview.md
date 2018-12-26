@@ -31,3 +31,6 @@ Group members are responsible for communicating in a timely matter to each other
 - Unit and Integration Testing
 - Develop API's to expose internal data to the public
 - Provide accessible web sites, pages and applications
+
+
+Ready to contribute? follow our [Getting Started](https://github.com/baltimorecounty/dotgov-assets/wiki/Getting-Started-as-a-Developer)
