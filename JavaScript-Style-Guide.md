@@ -3,6 +3,10 @@ As to not re-invent the wheel, we use the [Airbnb Style Guide](https://github.co
 
 ## Baltimore County Patterns
 
+### Naming Things
+
+Follow this [article](https://hackernoon.com/the-art-of-naming-variables-52f44de00aad) for advice on naming things. 
+
 ### Ternaries
 Ternaries should match the following format:
 
