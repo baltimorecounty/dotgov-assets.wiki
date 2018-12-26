@@ -1,5 +1,3 @@
-# Baltimore County Government Website Guidelines
-
 ## Mission
 
 Provide fast, user friendly, consistent experiences to all consumers of our websites and applications.
