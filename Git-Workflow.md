@@ -6,6 +6,7 @@ Follow the standard [Github flow](https://guides.github.com/introduction/flow/) 
 
 - **integration** - the latest, greatest development code. Feature branches are merged into this branch.
 - **master** - the latest, greatest production code. Hot-fixes are merged into this branch.
+- gh-pages - this branch is not protected, but should not be committed to manually. Our build process will managed this branch.
 
 ## Hotfixes
 
