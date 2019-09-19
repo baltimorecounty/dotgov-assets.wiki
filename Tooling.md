@@ -17,6 +17,6 @@ We recommend using the latest version of [Visual Studio Code](https://code.visua
 |Name   |Type   |Notes   |Docs|
 |---|---|---|---|
 |[Create React App](https://github.com/facebook/create-react-app)   |Application Development   |  Standard Front End application solution |[Getting Started](https://facebook.github.io/create-react-app/docs/getting-started)|
-|[Angular](https://angularjs.org/)   |Application Development   |  Legacy Front End application solution |[Developer Guide](https://docs.angularjs.org/guide)|
+|[Angular](https://angularjs.org/)   |Application Development   |  **Legacy** Front End application solution |[Developer Guide](https://docs.angularjs.org/guide)|
 |[jQuery](https://jquery.com/)   |Application Development   |  Cross Browser Javascript Library |[Docs](https://api.jquery.com/)|
 |[Sass](https://sass-lang.com/)   |Application Styling   |  CSS Preprocessor |[Guide](https://sass-lang.com/guide)|
