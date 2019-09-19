@@ -152,15 +152,15 @@ Note: TODO: add something about grayscale and setting a base gray color. White w
 
 ### Icons
 
-TODO: 
+We are fortunate enough to have a Pro Licence of [Font Awesome](https://fontawesome.com/). We include this via a script tag, which the design team or the front end team can provide.
 
 ### Margins and Padding
 
-TODO: 
+To our best abilities we try to control spacing with variables. Margin and padding should both work of the same base unit. It most cases we use `5px` as our base unit.
 
 ### Typography
 
-TODO: 
+We use [Google Fonts](https://fonts.google.com/) or a [websafe](https://www.w3schools.com/cssref/css_websafe_fonts.asp) fonts on our website. At most we like to include two different fonts on the site, typically one for headings and one for body text. If we use more, it has to be approved by design and typically developers will not be required to determine which font to use.
 
 ### Organization
 
