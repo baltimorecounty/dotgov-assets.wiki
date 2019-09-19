@@ -21,7 +21,7 @@ We will be using [webpack](https://webpack.js.org/) for bundling.
 - Follow [airbnb style guide](https://github.com/airbnb/javascript).
 - Use es6, then transpile.
 - Prefer React for widgets/applications.
-- TODO: Do we want to include type checking?
+- At this time we are not using type checking. We [proptypes](https://www.npmjs.com/package/prop-types) in our react apps and are open to the idea in the future.
 
 ### Organization
 
