@@ -6,7 +6,7 @@ In most cases you will use [create-react-app](https://github.com/facebook/create
 
 **Note**: you might no always need react, please consider your solution and talk to peers when deciding if you need to use react when building your app or widget.
 
-### Getting Started with 
+### Getting Started 
 
 1. Create a git repository for your app or widget, prefixed with `react`. Example: `react-my-awesome-app`
 1. Follow the [Create React App](https://reactjs.org/docs/create-a-new-react-app.html) guide to start building your application
@@ -15,6 +15,6 @@ In most cases you will use [create-react-app](https://github.com/facebook/create
 
 Other things
 
-1. At least one test per component (TODO)
-1. Should use the a baltimoire county component library in favor of custom components. (TODO)
+1. At least one test per component
+1. Should use the a Baltimore County component library in favor of custom components. (TODO)
 
